@@ -1,4 +1,4 @@
-# 🎯 Smart Attendance System
+ # 🎯 Smart Attendance System
 
 Professional AI-powered desktop attendance system using Face Recognition.
 
